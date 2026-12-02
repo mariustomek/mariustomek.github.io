@@ -69,6 +69,7 @@ export default function Home() {
                         "Folien Woche 8",
                         file("/files/TI_HS_26/slides_week09.pdf", "Folien Woche 9", "cyan-300"),
                         file("/files/TI_HS_26/slides_week10.pdf", "Folien Woche 10", "cyan-300"),
+                        file("/files/TI_HS_26/slides_week11.pdf", "Folien Woche 11", "cyan-300"),
                     )}
                     <br/>
                     <br/>
